@@ -13,7 +13,7 @@ A responsive, dark-themed interface template for a movie and TV archive with a f
 ![No dependencies](https://img.shields.io/badge/dependencies-none-111111?style=flat-square)
 ![License](https://img.shields.io/badge/license-MIT-111111?style=flat-square)
 
-**[Live preview](https://canmedet.github.io/sinematik-template/?lang=en)**
+**[Live preview](https://canmedet.github.io/ssetfilmizlee-template/?lang=en)**
 
 [Türkçe](README.md) · **English**
 
@@ -98,8 +98,8 @@ The components used across pages are defined in `css/style.css` and `js/app.js`:
 No installation needed; `index.html` can be opened directly in the browser.
 
 ```bash
-git clone https://github.com/canmedet/sinematik-template.git
-cd sinematik-template
+git clone https://github.com/canmedet/ssetfilmizlee-template.git
+cd ssetfilmizlee-template
 ```
 
 To run with a local server:
@@ -129,7 +129,7 @@ To turn it into a real product, replace the sample data with an API, browser sto
 ## Project structure
 
 ```
-sinematik-template/
+ssetfilmizlee-template/
 ├── *.html                 Template pages
 ├── css/style.css          Design variables, components, responsive rules
 ├── js/

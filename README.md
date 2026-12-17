@@ -13,7 +13,7 @@ Sabit genişlikli kutu düzenine sahip, koyu temalı bir film ve dizi arşivi i�
 ![Bağımlılık yok](https://img.shields.io/badge/ba%C4%9F%C4%B1ml%C4%B1l%C4%B1k-yok-111111?style=flat-square)
 ![Lisans](https://img.shields.io/badge/lisans-MIT-111111?style=flat-square)
 
-**[Canlı önizleme](https://canmedet.github.io/sinematik-template/)**
+**[Canlı önizleme](https://canmedet.github.io/ssetfilmizlee-template/)**
 
 **Türkçe** · [English](README.en.md)
 
@@ -98,8 +98,8 @@ Sayfalarda kullanılan bileşenler `css/style.css` ve `js/app.js` içinde ortak 
 Kurulum gerektirmez; `index.html` dosyası doğrudan tarayıcıda açılabilir.
 
 ```bash
-git clone https://github.com/canmedet/sinematik-template.git
-cd sinematik-template
+git clone https://github.com/canmedet/ssetfilmizlee-template.git
+cd ssetfilmizlee-template
 ```
 
 Yerel sunucu ile çalıştırmak için:
@@ -129,7 +129,7 @@ Gerçek bir ürüne dönüştürmek için örnek verinin bir API ile, tarayıcı
 ## Proje yapısı
 
 ```
-sinematik-template/
+ssetfilmizlee-template/
 ├── *.html                 Şablon sayfaları
 ├── css/style.css          Tasarım değişkenleri, bileşenler, responsive kurallar
 ├── js/
